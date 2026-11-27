@@ -1,0 +1,6 @@
+{
+  "name": "Maluti Hoogland Poultry — Free State",
+  "description": "Free-range eggs, pasture-raised poultry, and day-old chicks from Clarens in the Eastern Free State, South Africa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
